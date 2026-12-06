@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>پادمین | Podmin</title>
+  <link>https://t.me/podmin_ir</link>
+  <atom:link href="https://podmin-ir.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>fa</language>
+  <copyright>© امین رنجبرفرد</copyright>
+  <itunes:author>امین رنجبرفرد</itunes:author>
+  <itunes:owner>
+    <itunes:name>امین رنجبرفرد</itunes:name>
+    <itunes:email>ab1399.l.l.g@gmail.com</itunes:email>
+  </itunes:owner>
+  <itunes:image href="https://podmin-ir.github.io/podcast/cover.jpg"/>
+  <image>
+    <url>https://podmin-ir.github.io/podcast/cover.jpg</url>
+    <title>پادمین | Podmin</title>
+    <link>https://t.me/podmin_ir</link>
+  </image>
+  <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy"/></itunes:category>
+  <itunes:category text="Education"><itunes:category text="Self-Improvement"/></itunes:category>
+  <itunes:category text="TV &amp; Film"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:subtitle>خیلی دور… خیلی نزدیک، با امین</itunes:subtitle>
+  <description><![CDATA[خیلی دور… خیلی نزدیک، با امین
+
+پادمین پادکستی است برای لحظه‌هایی که بی‌اختیار دکمه‌ی پاز را می‌زنیم؛ وسط یک فیلم، یک کتاب، یک گفت‌وگو.
+هر هفته یک فیلم را با هم مرور می‌کنیم، روی لحظه‌هایش مکث می‌کنیم و می‌بینیم چه چیزی از آن صحنه‌ها در زندگی و کار خودمان تکرار می‌شود؛ نه برای درس دادن، برای اینکه با هم کشفش کنیم.
+
+فصل اول: ارتباط
+کانال تلگرام: t.me/podmin_ir]]></description>
+  <itunes:summary><![CDATA[پادمین پادکستی است برای لحظه‌هایی که بی‌اختیار دکمه‌ی پاز را می‌زنیم. هر هفته یک فیلم، یک مکث، و یک گفت‌وگو درباره‌ی خودمان، کار و آدم‌ها. فصل اول: ارتباط. با امین رنجبرفرد.]]></itunes:summary>
+
+  <item>
+    <title>اپیزود ۶: اسپات‌لایت (Spotlight)</title>
+    <itunes:title>اسپات‌لایت (Spotlight)</itunes:title>
+    <itunes:episode>6</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">podmin-s01e06</guid>
+    <pubDate>Sun, 06 Dec 2026 17:00:00 +0000</pubDate>
+    <enclosure url="https://podmin-ir.github.io/podcast/podmin-e06.mp3" length="20743168" type="audio/mpeg"/>
+    <itunes:duration>1724</itunes:duration>
+    <itunes:image href="https://podmin-ir.github.io/podcast/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[وقتی قدرت بی‌نظارت می‌شود و مرزهای اخلاقی بی‌صدا جابه‌جا می‌شوند، سکوت سازمانی به ساده‌ترین انتخاب تبدیل می‌شود.
+
+در این اپیزود دکمه‌ی پاز را روی فیلم «اسپات‌لایت» (Spotlight، تام مک‌کارتی، ۲۰۱۵) می‌زنیم؛ روایتی واقعی از چهار روزنامه‌نگار روزنامه بوستون گلوب که در سال ۲۰۰۳ برنده جایزه پولیتزر خدمات عمومی شدند؛ فیلمی که بی‌هیچ اکشن و هیاهویی، چطور یک سیستم ریشه‌دار را زیر ذره‌بین می‌برد و ما را به دیدنِ خودمان و محیط کارمان دعوت می‌کند.
+
+- مکث اول: جابه‌جایی بی‌صدای مرزها، سکوت سازمانی و «لغزش تدریجی اخلاق» (اروینگ گافمن و پژوهش‌های لغزش اخلاقی)
+
+- مکث دوم: ارزش نگاه بکر و بی‌قضاوتِ یک تازه‌وارد در برابر عادت‌ها و تعارف‌های جاافتاده
+
+- مکث سوم: راز دوام یک تیم تخصصی زیر فشار؛ هدف غایی مشترک (مظفر شریف) و «تعارض سازنده وظیفه‌محور» بدون تبدیل اختلاف‌نظر به جنگ شخصی
+
+- مکث چهارم و پنجم: بیداری وجدان، اثر تماشاگر، مسئولیت جمعی، هزینه شخصی ایستادن پای حقیقت و ایثار خاموش
+
+- سه پرسش برای مرور در طول هفته و یک تمرین ساده برای شکستن اولین ترک روی دیوار سکوت
+
+
+مهارت این هفته: شکستن سکوت سازمانی، تعارض سازنده وظیفه‌محور و شجاعت ایستادن پای حقیقت.
+
+هفته‌ی بعد: «سخنرانی پادشاه» (The King's Speech)
+
+خیلی دور… خیلی نزدیک، با امین
+کانال تلگرام: t.me/podmin_ir]]></description>
+  </item>
+
+  <item>
+    <title>اپیزود ۵: کارآموز (The Intern)</title>
+    <itunes:title>کارآموز (The Intern)</itunes:title>
+    <itunes:episode>5</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">podmin-s01e05</guid>
+    <pubDate>Thu, 26 Nov 2026 07:30:00 +0000</pubDate>
+    <enclosure url="https://podmin-ir.github.io/podcast/podmin-e05.mp3" length="21296101" type="audio/mpeg"/>
+    <itunes:duration>1775</itunes:duration>
+    <itunes:image href="https://podmin-ir.github.io/podcast/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[تفاوتِ نسل‌ها برای حذف کردنِ هم نیست؛ برای ترکیبِ فرهنگی و تکمیل کردنِ نقاط کور است.
+
+در این اپیزود دکمه‌ی پاز را روی فیلم «کارآموز» (The Intern، ننسی مایرز، ۲۰۱۵) می‌زنیم؛ قصه‌ی بِن ویتاکِر هفتاد ساله (رابرت دنیرو) که پس از بازنشستگی به‌عنوان کارآموز ارشد وارد یک استارتاپ پرشتاب در بروکلین می‌شود و کنار جولز آستین (ان هثوی)، مدیرعامل خسته و تک‌بُعدی‌اش، بی‌هیچ سخنرانی و دستوری حالِ یک سازمان را عوض می‌کند.
+
+- شکافِ بین‌نسلی؛ از برچسب «نسل Z و قدیم» تا ترکیب فرهنگی (اریک اریکسون و لارا کارستنسن)
+
+- کم‌حرفی، نظم و الگوسازی رفتاری؛ یادگیری اجتماعی (بندورا) و دانش ضمنی (پولانی)
+
+- سرایت آرامش در شبکه‌های انسانی (کریستاکیس و فاولر)، رهبری خدمت‌گزار و امنیت روانی
+
+- زندگیِ تک‌بُعدی و مطالعه‌ی ۸۵ ساله‌ی هاروارد درباره‌ی رشد بزرگسالان (دکتر رابرت والدینگر)
+
+- منتورینگ و صراحتِ تمام‌عیار (کیم اسکات): حمایت عاطفی کنار چارچوب و صداقتِ عقلانی
+
+- صحنه‌ی پایانی تای‌چی در پارک و بازگشت به اصلِ شادی: کیفیتِ رابطه‌ها
+
+
+مهارت این هفته: ترکیب فرهنگی بین‌نسلی، الگوسازی رفتاری و کیفیت رابطه‌ها.
+
+هفته‌ی بعد: «اسپات‌لایت» (Spotlight)
+
+خیلی دور… خیلی نزدیک، با امین
+کانال تلگرام: t.me/podmin_ir]]></description>
+  </item>
+
+  <item>
+    <title>اپیزود ۴: ویپلش (Whiplash)</title>
+    <itunes:title>ویپلش (Whiplash)</itunes:title>
+    <itunes:episode>4</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">podmin-s01e04</guid>
+    <pubDate>Tue, 17 Nov 2026 07:30:00 +0000</pubDate>
+    <enclosure url="https://podmin-ir.github.io/podcast/podmin-e04.mp3" length="21736494" type="audio/mpeg"/>
+    <itunes:duration>1811</itunes:duration>
+    <itunes:image href="https://podmin-ir.github.io/podcast/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[موندن برای یادگیری شجاعته؛ اما موندن برای اثبات کردنِ خودت به دیگران، اعتیاده.
+
+در این اپیزود دکمه‌ی پاز را روی فیلم «ویپلش» (Whiplash، دیمین شزل، ۲۰۱۴) می‌زنیم؛ قصه‌ی اَندرو نِیمَن، درامر جوانی که می‌خواهد یکی از بزرگ‌ترین‌ها شود، و تِرِنس فِلِچِر، رهبر ارکستری که مرز میان سخت‌گیری برای رشد و له‌کردنِ روح آدم‌ها را گم می‌کند.
+
+- تفاوت عزت‌نفس (روزنبرگ)، اعتمادبه‌نفس و خودکارآمدی (بندورا)
+
+- مثلث تاریک شخصیت در مدیران و مربی‌های سمی (پالهاس و ویلیامز)
+
+- خون روی طبل، «قوی سیاه» و سه نوع کمال‌گرایی (هویت و فلت)
+
+- چهار منبعِ خودکارآمدی و اینکه یک رهبر سمی چطور آن‌ها را می‌شکند
+
+- تصادف، طغیان و سه نشانه‌ی روشن برای «وقتِ رفتن»
+
+- کلوب جاز و مدل «صراحت تمام‌عیار / گفتگوی صریح» (کیم اسکات)
+
+- کارنِگی هال، بازگشتن روی صحنه و نگاهِ بی‌قیدوشرطِ پدر
+
+
+مهارت این هفته: بازخورد دادن و مرز داشتن.
+
+هفته‌ی بعد: «کارآموز» (The Intern)
+
+خیلی دور… خیلی نزدیک، با امین
+کانال تلگرام: t.me/podmin_ir]]></description>
+  </item>
+
+  <item>
+    <title>اپیزود ۳: دست‌نیافتنی‌ها (The Intouchables)</title>
+    <itunes:title>دست‌نیافتنی‌ها (The Intouchables)</itunes:title>
+    <itunes:episode>3</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">podmin-s01e03</guid>
+    <pubDate>Sun, 08 Nov 2026 07:30:00 +0000</pubDate>
+    <enclosure url="https://podmin-ir.github.io/podcast/podmin-e03.mp3" length="21973531" type="audio/mpeg"/>
+    <itunes:duration>2743</itunes:duration>
+    <itunes:image href="https://podmin-ir.github.io/podcast/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[ترحم از بالا به آدم نگاه می‌کنه؛ همراهی کنار آدم راه می‌ره.
+
+در این اپیزود دکمه‌ی پاز را روی فیلم «دست‌نیافتنی‌ها» (Intouchables، اریک تولدانو و الیویه نَکاش، ۲۰۱۱) می‌زنیم؛ قصه‌ی واقعی مردی ثروتمند که از گردن به پایین فلج است، و جوانی از حاشیه‌ی پاریس که فقط برای گرفتن یک امضا آمده بود.
+
+- نگاه اول و «برش‌های نازک»
+
+- محیطی که زبان، حافظه و هویت ما را می‌سازد
+
+- «بستری سخت»: همراهی بی‌رحم از نگاه نیچه
+
+- شوخ‌طبعی پیونددهنده
+
+- شرط دویست یورویی: اعتماد، مهار هیجان و ایفای نقش
+
+- «واقع‌بین؟»: منطقه‌ی امن، ترس، یادگیری و رشد
+
+- «ماشین تجربه»ی اندی کلارک، تأثیر متقابل آدم‌ها و تنوع در سازمان
+
+
+مهارت این هفته: همراهی.
+
+هفته‌ی بعد: «ویپلش» (Whiplash)
+
+خیلی دور… خیلی نزدیک، با امین
+کانال تلگرام: t.me/podmin_ir]]></description>
+  </item>
+  <item>
+    <title>اپیزود ۲: شکار (The Hunt)</title>
+    <itunes:title>شکار (The Hunt)</itunes:title>
+    <itunes:episode>2</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">podmin-s01e02</guid>
+    <pubDate>Mon, 02 Nov 2026 07:45:00 +0000</pubDate>
+    <enclosure url="https://podmin-ir.github.io/podcast/podmin-e02.mp3" length="24659356" type="audio/mpeg"/>
+    <itunes:duration>3079</itunes:duration>
+    <itunes:image href="https://podmin-ir.github.io/podcast/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[ما کجا، توی نقش گرته، زودتر از اونی که باید حکم دادیم؟
+
+در این اپیزود دکمه‌ی پاز را روی فیلم «شکار» (The Hunt، توماس وینتربرگ، ۲۰۱۲) می‌زنیم: یک جمله‌ی کودکانه، یک برداشت عجولانه، و شهری کوچک که با هم از نردبان استنتاج بالا می‌رود.
+
+- قضاوت فردی: از جمله‌ی کلارا تا برداشت گرته
+
+- وقتی یک جمع تعریفش را عوض می‌کند: هراس اخلاقی، برچسب، مارپیچ سکوت و سازوکار قربانی
+
+- همین‌ها در سازمان: شایعه، تفکر گروهی، اثر گولم، سکوت سازمانی
+
+- راه پایین آمدن از نردبان، و زخمی که می‌ماند
+
+
+مهارت این هفته: مکث قبل از قضاوت.
+
+هفته‌ی بعد: «دست‌نیافتنی‌ها» (Intouchables)
+
+خیلی دور… خیلی نزدیک، با امین
+کانال تلگرام: t.me/podmin_ir]]></description>
+  </item>
+
+  <item>
+    <title>اپیزود ۱: ورود (Arrival)</title>
+    <itunes:title>ورود (Arrival)</itunes:title>
+    <itunes:episode>1</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">podmin-s01e01</guid>
+    <pubDate>Mon, 26 Oct 2026 07:45:00 +0000</pubDate>
+    <enclosure url="https://podmin-ir.github.io/podcast/podmin-e01.mp3" length="22081234" type="audio/mpeg"/>
+    <itunes:duration>2193</itunes:duration>
+    <itunes:image href="https://podmin-ir.github.io/podcast/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[اگه از اول می‌دونستید یه رابطه کجا تموم می‌شه… باز هم شروعش می‌کردید؟
+
+در این اپیزود دکمه‌ی پاز را روی فیلم «ورود» (Arrival، دنی ویلنوو، ۲۰۱۶) می‌زنیم و سراغ یک سؤال ساده و سخت می‌رویم: چرا حتی وقتی زبانمان یکی است، همدیگر را نمی‌فهمیم؟
+
+- اعتماد بی‌چون‌وچرا و «بیست ثانیه» وقت خریدن
+
+- مثلث حافظه، زبان و ارتباط
+
+- زمان، جبر و داشتن اختیار
+
+- سوگ و انتخاب: زندگی با علم به پایان
+
+
+هفتهی بعد: «شکار» (The Hunt)
+
+خیلی دور… خیلی نزدیک، با امین
+کانال تلگرام: t.me/podmin_ir]]></description>
+  </item>
+
+  <item>
+    <title>اپیزود صفر: دکمه‌ی پاز</title>
+    <itunes:title>دکمه‌ی پاز</itunes:title>
+    <itunes:episode>0</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">podmin-s01e00</guid>
+    <pubDate>Mon, 19 Oct 2026 08:00:00 +0000</pubDate>
+    <enclosure url="https://podmin-ir.github.io/podcast/padmin-e00.mp3" length="11503042" type="audio/mpeg"/>
+    <itunes:duration>572</itunes:duration>
+    <itunes:image href="https://podmin-ir.github.io/podcast/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <description><![CDATA[اولین اپیزود پادمین؛ نه درباره‌ی یک فیلم، که درباره‌ی خودِ این مسیر.
+غرقگی یا فلو؛ لحظه‌هایی که زمان را گم می‌کنیم. دکمه‌ی پاز؛ مکث‌هایی که وسط یک فیلم، چیزی از زندگی خودمان را نشانمان می‌دهند. پادمین چیست، چرا شروع شد، و فصل اول با موضوع «ارتباط» قرار است ما را به کجا ببرد.
+
+خیلی دور… خیلی نزدیک، با امین
+کانال تلگرام: t.me/podmin_ir]]></description>
+  </item>
+</channel>
+</rss>
